@@ -4,7 +4,7 @@ Browser-based Lithuanian vehicle registry data explorer. Zero backend — runs e
 
 ## DATA
 
-Used 2026-07-04 https://www.regitra.lt/imone/atviri-duomenys/
+Used 2026-11-01 https://www.regitra.lt/imone/atviri-duomenys/
 
 ## Setup
 
